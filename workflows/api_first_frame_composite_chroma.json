@@ -1,0 +1,89 @@
+{
+  "1": {
+    "inputs": {
+      "image": ""
+    },
+    "class_type": "LoadImage",
+    "_meta": {
+      "title": "Load Background"
+    }
+  },
+  "2": {
+    "inputs": {
+      "image": ""
+    },
+    "class_type": "LoadImage",
+    "_meta": {
+      "title": "Load Character (Chroma BG)"
+    }
+  },
+  "3": {
+    "inputs": {
+      "image": [
+        "2",
+        0
+      ],
+      "upscale_method": "lanczos",
+      "scale_by": 0.7
+    },
+    "class_type": "ImageScaleBy",
+    "_meta": {
+      "title": "Scale Character"
+    }
+  },
+  "4": {
+    "inputs": {
+      "images": [
+        "3",
+        0
+      ],
+      "invert": true,
+      "red": 255,
+      "green": 0,
+      "blue": 255,
+      "threshold": 30,
+      "per_batch": 16
+    },
+    "class_type": "ColorToMask",
+    "_meta": {
+      "title": "Chroma Key Mask"
+    }
+  },
+  "5": {
+    "inputs": {
+      "destination": [
+        "1",
+        0
+      ],
+      "source": [
+        "3",
+        0
+      ],
+      "mask": [
+        "4",
+        0
+      ],
+      "x": 435,
+      "y": 230,
+      "resize_source": false
+    },
+    "class_type": "ImageCompositeMasked",
+    "_meta": {
+      "title": "Composite"
+    }
+  },
+  "6": {
+    "inputs": {
+      "filename_prefix": "storyboard/first_frame",
+      "images": [
+        "5",
+        0
+      ]
+    },
+    "class_type": "SaveImage",
+    "_meta": {
+      "title": "Save First Frame"
+    }
+  }
+}
+

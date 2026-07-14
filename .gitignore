@@ -1,0 +1,14 @@
+outputs/
+character/
+video_script/
+storyboard/
+shots/
+tools/ffmpeg/
+
+# Secrets / local config
+.env
+.env.*
+!.env.example
+.agents/*
+
+\__pycache__

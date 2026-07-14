@@ -1,0 +1,47 @@
+{
+  "3": {
+    "inputs": {
+      "text_prompt": "Quiet café ambience, soft room tone, faint distant chatter, no background music.\n\nElena (woman in her late twenties, warm mid-range voice, soft but clear, calm and friendly, voiced by @Audio1) says gently:\n\"Hi, I'm Elena. Thanks for joining me today. I'll speak naturally, warmly, and clearly, just like my reference voice.\"\n\nElena (voiced by @Audio1), a little warmer, says:\n\"Listen for my pitch, my pauses, and how I finish each sentence softly but clearly.\"\n\nEnds in silence.",
+      "reference_mode": "audio reference",
+      "sample_rate": "24000",
+      "speech_rate": 0,
+      "loudness_rate": 0,
+      "pitch_rate": 0,
+      "seed": 1266743122,
+      "reference_mode.reference_audio_1": [
+        "8",
+        0
+      ]
+    },
+    "class_type": "ByteDanceSeedAudio",
+    "_meta": {
+      "title": "ByteDance Seed Audio 1.0"
+    }
+  },
+  "4": {
+    "inputs": {
+      "filename_prefix": "audio/Seed_Audio_1.0_r2a",
+      "format": "mp3",
+      "format.quality": "V0",
+      "audioUI": "",
+      "audio": [
+        "3",
+        0
+      ]
+    },
+    "class_type": "SaveAudioAdvanced",
+    "_meta": {
+      "title": "Save Audio (Advanced)"
+    }
+  },
+  "8": {
+    "inputs": {
+      "audio": "seed_audio_ref_audio1.mp3",
+      "audioUI": "/api/view?filename=seed_audio_ref_audio1.mp3&type=input&subfolder=&"
+    },
+    "class_type": "LoadAudio",
+    "_meta": {
+      "title": "Load Audio"
+    }
+  }
+}

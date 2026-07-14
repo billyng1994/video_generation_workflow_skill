@@ -1,0 +1,46 @@
+{
+  "3": {
+    "inputs": {
+      "text_prompt": "[Environment: quiet dreamlike garden at dusk, soft blue light, petals drifting, faint water ripples, goldfish swimming overhead.]\n\n[Background music: gentle piano and airy strings, slow, melancholic, ethereal. Ambience: soft wind, distant chimes.]\n\n[Language: English only. All dialogue must be spoken in English.]\n\nThe girl (young woman, soft breathy voice, quiet and fragile, dreamy, slightly sad) whispers:\n\"I thought the flowers would stay with me forever.\"\n\n[Long pause. Petals fall. Water shimmers.]\n\nShe (same voice, a little warmer) says softly:\n\"Maybe that is why this place feels beautiful.\"\n\n[Background music fades to a single piano note, then silence.]",
+      "reference_mode": "image reference",
+      "sample_rate": "24000",
+      "speech_rate": 0,
+      "loudness_rate": 0,
+      "pitch_rate": 0,
+      "seed": 693517337,
+      "reference_mode.reference_image": [
+        "6",
+        0
+      ]
+    },
+    "class_type": "ByteDanceSeedAudio",
+    "_meta": {
+      "title": "ByteDance Seed Audio 1.0"
+    }
+  },
+  "4": {
+    "inputs": {
+      "filename_prefix": "audio/Seed_Audio_1.0",
+      "format": "mp3",
+      "format.quality": "V0",
+      "audioUI": "/api/view?filename=380dab265880fe78457ff87b405e7aef8e1d1eac2cc52741573d6242c5c1191a.mp3&type=output&subfolder=audio&",
+      "audio": [
+        "3",
+        0
+      ]
+    },
+    "class_type": "SaveAudioAdvanced",
+    "_meta": {
+      "title": "Save Audio (Advanced)"
+    }
+  },
+  "6": {
+    "inputs": {
+      "image": "girl_and_fish.png"
+    },
+    "class_type": "LoadImage",
+    "_meta": {
+      "title": "Load Image"
+    }
+  }
+}

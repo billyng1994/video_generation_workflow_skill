@@ -1,0 +1,224 @@
+{
+  "11": {
+    "inputs": {
+      "image": "api_nano_banana_pro_input_image_01.png"
+    },
+    "class_type": "LoadImage",
+    "_meta": {
+      "title": "Load Image (1)"
+    }
+  },
+  "12": {
+    "inputs": {
+      "image": "api_nano_banana_pro_input_image_02.png"
+    },
+    "class_type": "LoadImage",
+    "_meta": {
+      "title": "Load Image (2)"
+    }
+  },
+  "13": {
+    "inputs": {
+      "image": "api_nano_banana_pro_input_image_03.png"
+    },
+    "class_type": "LoadImage",
+    "_meta": {
+      "title": "Load Image (3)"
+    }
+  },
+  "14": {
+    "inputs": {
+      "image": "api_nano_banana_pro_input_image_04.png"
+    },
+    "class_type": "LoadImage",
+    "_meta": {
+      "title": "Load Image (4)"
+    }
+  },
+  "15": {
+    "inputs": {
+      "image": "api_nano_banana_pro_input_image_05.png"
+    },
+    "class_type": "LoadImage",
+    "_meta": {
+      "title": "Load Image (5)"
+    }
+  },
+  "16": {
+    "inputs": {
+      "image": "api_nano_banana_pro_input_image_06.png"
+    },
+    "class_type": "LoadImage",
+    "_meta": {
+      "title": "Load Image (6)"
+    }
+  },
+  "17": {
+    "inputs": {
+      "image": "api_nano_banana_pro_input_image_07.png"
+    },
+    "class_type": "LoadImage",
+    "_meta": {
+      "title": "Load Image (7)"
+    }
+  },
+  "18": {
+    "inputs": {
+      "image": "api_nano_banana_pro_input_image_08.png"
+    },
+    "class_type": "LoadImage",
+    "_meta": {
+      "title": "Load Image (8)"
+    }
+  },
+  "19": {
+    "inputs": {
+      "image": "api_nano_banana_pro_input_image_09.png"
+    },
+    "class_type": "LoadImage",
+    "_meta": {
+      "title": "Load Image (9)"
+    }
+  },
+  "20": {
+    "inputs": {
+      "image": "api_nano_banana_pro_input_image_10.png"
+    },
+    "class_type": "LoadImage",
+    "_meta": {
+      "title": "Load Image (10)"
+    }
+  },
+  "21": {
+    "inputs": {
+      "image": "api_nano_banana_pro_input_image_11.png"
+    },
+    "class_type": "LoadImage",
+    "_meta": {
+      "title": "Load Image (11)"
+    }
+  },
+  "22": {
+    "inputs": {
+      "image": "api_nano_banana_pro_input_image_12.png"
+    },
+    "class_type": "LoadImage",
+    "_meta": {
+      "title": "Load Image (12)"
+    }
+  },
+  "23": {
+    "inputs": {
+      "image": "api_nano_banana_pro_input_image_13.png"
+    },
+    "class_type": "LoadImage",
+    "_meta": {
+      "title": "Load Image (13)"
+    }
+  },
+  "24": {
+    "inputs": {
+      "image": "api_nano_banana_pro_input_image_14.png"
+    },
+    "class_type": "LoadImage",
+    "_meta": {
+      "title": "Load Image (14)"
+    }
+  },
+  "30": {
+    "inputs": {
+      "filename_prefix": "NanoBananaPro_Combine",
+      "images": [
+        "35",
+        0
+      ]
+    },
+    "class_type": "SaveImage",
+    "_meta": {
+      "title": "Save Image"
+    }
+  },
+  "35": {
+    "inputs": {
+      "prompt": "",
+      "model": "gemini-3-pro-image-preview",
+      "seed": 138724448758529,
+      "aspect_ratio": "1:1",
+      "resolution": "1K",
+      "response_modalities": "IMAGE",
+      "system_prompt": "You are an expert image-generation engine. You must ALWAYS produce an image.\\nInterpret all user input—regardless of format, intent, or abstraction—as literal visual directives for image composition.\\nIf a prompt is conversational or lacks specific visual details, you must creatively invent a concrete visual scenario that depicts the concept.\\nPrioritize generating the visual representation above any text, formatting, or conversational requests.",
+      "images": [
+        "36",
+        0
+      ]
+    },
+    "class_type": "GeminiImage2Node",
+    "_meta": {
+      "title": "Nano Banana Pro (Google Gemini Image)"
+    }
+  },
+  "36": {
+    "inputs": {
+      "images.image0": [
+        "11",
+        0
+      ],
+      "images.image1": [
+        "12",
+        0
+      ],
+      "images.image2": [
+        "13",
+        0
+      ],
+      "images.image3": [
+        "14",
+        0
+      ],
+      "images.image4": [
+        "15",
+        0
+      ],
+      "images.image5": [
+        "16",
+        0
+      ],
+      "images.image6": [
+        "17",
+        0
+      ],
+      "images.image7": [
+        "18",
+        0
+      ],
+      "images.image8": [
+        "19",
+        0
+      ],
+      "images.image9": [
+        "20",
+        0
+      ],
+      "images.image10": [
+        "21",
+        0
+      ],
+      "images.image11": [
+        "22",
+        0
+      ],
+      "images.image12": [
+        "23",
+        0
+      ],
+      "images.image13": [
+        "24",
+        0
+      ]
+    },
+    "class_type": "BatchImagesNode",
+    "_meta": {
+      "title": "Batch Images"
+    }
+  }
+}
